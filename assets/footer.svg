@@ -1,14 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="120" viewBox="0 10 860 120">
   <defs>
     <linearGradient id="fg" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#16161b"/><stop offset="0.55" stop-color="#7a2a14"/><stop offset="1" stop-color="#ff5722"/>
+      <stop offset="0" stop-color="#111114"/><stop offset="1" stop-color="#16161b"/>
     </linearGradient>
+    <radialGradient id="fgglow" cx="1" cy="0" r="0.9">
+      <stop offset="0" stop-color="#ff5722" stop-opacity="0.22"/><stop offset="1" stop-color="#ff5722" stop-opacity="0"/>
+    </radialGradient>
     <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
       <path d="M24 0H0V24" fill="none" stroke="#ECE7DA" stroke-opacity="0.05"/>
     </pattern>
   </defs>
   <g transform="rotate(180 430.0 115.0)">
     <path d="M0 0H860V178C700 214 520 160 330 186C200 204 90 196 0 204Z" fill="url(#fg)"/>
+    <path d="M0 0H860V178C700 214 520 160 330 186C200 204 90 196 0 204Z" fill="url(#fgglow)"/>
     <path d="M0 0H860V178C700 214 520 160 330 186C200 204 90 196 0 204Z" fill="url(#grid)"/>
+    <path d="M0 0H860V178C700 214 520 160 330 186C200 204 90 196 0 204Z" fill="none" stroke="#27272f"/>
   </g>
 </svg>

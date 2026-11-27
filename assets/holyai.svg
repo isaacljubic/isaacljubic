@@ -4,20 +4,20 @@
       <stop offset="0" stop-color="#ECE7DA"/><stop offset="1" stop-color="#ff8a4a"/>
     </linearGradient>
     <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#ff5722"/><stop offset="1" stop-color="#ff8a4a" stop-opacity="0"/>
+      <stop offset="0" stop-color="#ff5722" stop-opacity="0.8"/><stop offset="0.35" stop-color="#ff5722" stop-opacity="0"/>
     </linearGradient>
     <radialGradient id="glow" cx="0" cy="0" r="1">
-      <stop offset="0" stop-color="#ff5722" stop-opacity="0.16"/><stop offset="1" stop-color="#ff5722" stop-opacity="0"/>
+      <stop offset="0" stop-color="#ff5722" stop-opacity="0.06"/><stop offset="1" stop-color="#ff5722" stop-opacity="0"/>
     </radialGradient>
     <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
       <path d="M24 0H0V24" fill="none" stroke="#ECE7DA" stroke-opacity="0.04"/>
     </pattern>
     <clipPath id="clip"><rect width="420" height="200" rx="12"/></clipPath>
     <style>
-      .tag   { font: 600 11px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; letter-spacing: 1.5px; fill: #ff8a4a; }
-      .title { font: 700 26px Geist, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: url(#t); }
+      .tag   { font: 600 11px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; letter-spacing: 1.5px; fill: #9b9588; }
+      .title { font: 700 26px Geist, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #ECE7DA; }
       .desc  { font: 400 14px Geist, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #9b9588; }
-      .chip  { font: 500 11px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; fill: #ff8a4a; }
+      .chip  { font: 500 11px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; fill: #9b9588; }
       .pill  { font: 600 10px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; letter-spacing: 1px; }
       .mark  { font: 800 110px Geist, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #ECE7DA; fill-opacity: 0.035; }
     </style>
@@ -28,13 +28,12 @@
     <ellipse cx="0" cy="0" rx="260" ry="200" fill="url(#glow)">
       <animate attributeName="opacity" values="0.6;1;0.6" dur="5s" repeatCount="indefinite"/>
     </ellipse>
-    <text x="406" y="218" class="mark" text-anchor="end">AI</text>
     <rect width="420" height="2" fill="url(#edge)"/>
   </g>
   <rect x="0.5" y="0.5" width="419" height="199" rx="12" fill="none" stroke="#27272f"/>
   <text x="28" y="41" class="tag">AI CHATBOT</text>
-  <rect x="341" y="25" width="55" height="22" rx="11" fill="none" stroke="#4dd35a" stroke-opacity="0.4"/><circle cx="354" cy="36" r="3.5" fill="#4dd35a"><animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/></circle><text x="363" y="40" class="pill" fill="#4dd35a">LIVE</text>
+  <rect x="338" y="25" width="58" height="22" rx="11" fill="none" stroke="#4dd35a" stroke-opacity="0.4"/><circle cx="351" cy="36" r="3.5" fill="#4dd35a"><animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/></circle><text x="360" y="40" class="pill" fill="#4dd35a">LIVE</text>
   <text x="28" y="78" class="title">HolyAI</text>
   <text x="28" y="108" class="desc">AI chatbot for conversations with interpretations</text><text x="28" y="129" class="desc">of religious figures.</text>
-  <rect x="28" y="160" width="112" height="22" rx="4" fill="#ff5722" fill-opacity="0.10" stroke="#ff5722" stroke-opacity="0.35"/><text x="84" y="175" class="chip" text-anchor="middle">Fine-tuned LLM</text><rect x="147.8" y="160" width="38" height="22" rx="4" fill="#ff5722" fill-opacity="0.10" stroke="#ff5722" stroke-opacity="0.35"/><text x="167" y="175" class="chip" text-anchor="middle">RAG</text><rect x="193.9" y="160" width="52" height="22" rx="4" fill="#ff5722" fill-opacity="0.10" stroke="#ff5722" stroke-opacity="0.35"/><text x="220" y="175" class="chip" text-anchor="middle">React</text><rect x="253.4" y="160" width="65" height="22" rx="4" fill="#ff5722" fill-opacity="0.10" stroke="#ff5722" stroke-opacity="0.35"/><text x="286" y="175" class="chip" text-anchor="middle">FastAPI</text>
+  <rect x="28" y="160" width="112" height="22" rx="4" fill="#ECE7DA" fill-opacity="0.03" stroke="#27272f"/><text x="84" y="175" class="chip" text-anchor="middle">Fine-tuned LLM</text><rect x="147.8" y="160" width="38" height="22" rx="4" fill="#ECE7DA" fill-opacity="0.03" stroke="#27272f"/><text x="167" y="175" class="chip" text-anchor="middle">RAG</text><rect x="193.9" y="160" width="52" height="22" rx="4" fill="#ECE7DA" fill-opacity="0.03" stroke="#27272f"/><text x="220" y="175" class="chip" text-anchor="middle">React</text><rect x="253.4" y="160" width="65" height="22" rx="4" fill="#ECE7DA" fill-opacity="0.03" stroke="#27272f"/><text x="286" y="175" class="chip" text-anchor="middle">FastAPI</text>
 </svg>
