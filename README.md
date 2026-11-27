@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=520&height=36&lines=Building+AI+systems;Building+cryptographic+frameworks;Building+data+processing+infrastructure" alt="Building AI systems, cryptographic frameworks and data processing infrastructure" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2200&pause=2500&color=38BDF8&center=true&multiline=true&width=600&height=96&lines=AI+systems;Cryptographic+frameworks;Data+processing+infrastructure" alt="AI systems, cryptographic frameworks, data processing infrastructure" />
 </p>
 
 <p align="center">
@@ -15,39 +15,39 @@
 <br>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,postgres,ts,js,cpp,fastapi,react,nextjs,tailwind,supabase,flutter,figma&perline=4" height="195" alt="Python, PostgreSQL, TypeScript, JavaScript, C++, FastAPI, React, Next.js, Tailwind, Supabase, Flutter, Figma" />
+  <img src="https://skillicons.dev/icons?i=py,postgres,ts,js,cpp,fastapi,react,nextjs,tailwind,supabase,flutter,figma&perline=4" height="160" align="middle" alt="Python, PostgreSQL, TypeScript, JavaScript, C++, FastAPI, React, Next.js, Tailwind, Supabase, Flutter, Figma" />
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=isaacljubic&theme=dark&border_radius=16&background=161B22&stroke=30363D&ring=38BDF8&fire=A78BFA&currStreakLabel=38BDF8" height="195" alt="GitHub streak" /></a>
+  <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=isaacljubic&theme=dark&border_radius=16&background=161B22&stroke=30363D&ring=38BDF8&fire=A78BFA&currStreakLabel=38BDF8" height="195" align="middle" alt="GitHub streak" /></a>
 </p>
 
 <br>
 
 <p align="center">
-  <img src="assets/projects.svg" width="860" alt="Projects" />
+  <img src="assets/projects.svg" width="100%" alt="Projects" />
 </p>
 
 <p align="center">
-  <a href="https://northconsulting.com.au"><img src="assets/north.svg" width="420" alt="North Consulting" /></a>
+  <a href="https://northconsulting.com.au"><img src="assets/north.svg" width="48%" alt="North Consulting" /></a>
   &nbsp;
-  <a href="https://valency.exchange"><img src="assets/valency.svg" width="420" alt="Valency" /></a>
+  <a href="https://valency.exchange"><img src="assets/valency.svg" width="48%" alt="Valency" /></a>
 </p>
 
 <p align="center">
-  <a href="https://oextime.com"><img src="assets/oex.svg" width="420" alt="OEX Timepieces" /></a>
+  <a href="https://oextime.com"><img src="assets/oex.svg" width="48%" alt="OEX Timepieces" /></a>
   &nbsp;
-  <img src="assets/holyai.svg" width="420" alt="HolyAI" />
+  <img src="assets/holyai.svg" width="48%" alt="HolyAI" />
 </p>
 
 <br>
 
 <p align="center">
-  <img src="assets/open-source.svg" width="860" alt="Open source" />
+  <img src="assets/open-source.svg" width="100%" alt="Open source" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/thevalencyproject/valency-core"><img src="assets/valency-core.svg" width="420" alt="valency-core" /></a>
+  <a href="https://github.com/thevalencyproject/valency-core"><img src="assets/valency-core.svg" width="48%" alt="valency-core" /></a>
   &nbsp;
-  <a href="https://github.com/isaacljubic/Horizon"><img src="assets/horizon.svg" width="420" alt="Horizon" /></a>
+  <a href="https://github.com/isaacljubic/Horizon"><img src="assets/horizon.svg" width="48%" alt="Horizon" /></a>
 </p>
 
 <p align="center">
