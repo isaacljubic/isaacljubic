@@ -1,9 +1,11 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,100:a78bfa&height=200&section=header&text=Isaac%20Ljubic&fontSize=56&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Computer%20Systems%20Engineer&descSize=18&descAlignY=58" width="100%" alt="Isaac Ljubic, Computer Systems Engineer" />
+  <img src="assets/header.svg" width="100%" alt="Isaac Ljubic, Computer Systems Engineer" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2200&pause=2500&color=38BDF8&center=true&multiline=true&width=600&height=96&lines=AI+systems;Cryptographic+frameworks;Data+processing+infrastructure" alt="AI systems, cryptographic frameworks, data processing infrastructure" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=1200&pause=100000&color=ECE7DA&center=true&vCenter=true&repeat=false&width=520&height=34&lines=I'm+building:" alt="I'm building:" />
+  <br>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=2200&pause=1800&color=FF8A4A&center=true&vCenter=true&width=520&height=34&lines=AI+systems;Cryptographic+frameworks;Data+processing+infrastructure" alt="AI systems, cryptographic frameworks, data processing infrastructure" />
 </p>
 
 <p align="center">
@@ -17,7 +19,7 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,postgres,ts,js,cpp,fastapi,react,nextjs,tailwind,supabase,flutter,figma&perline=4" height="160" align="middle" alt="Python, PostgreSQL, TypeScript, JavaScript, C++, FastAPI, React, Next.js, Tailwind, Supabase, Flutter, Figma" />
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=isaacljubic&theme=dark&border_radius=16&background=161B22&stroke=30363D&ring=38BDF8&fire=A78BFA&currStreakLabel=38BDF8" height="195" align="middle" alt="GitHub streak" /></a>
+  <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=isaacljubic&theme=dark&border_radius=12&background=16161B&border=27272F&stroke=27272F&ring=FF5722&fire=FF8A4A&currStreakNum=ECE7DA&currStreakLabel=FF8A4A&sideNums=ECE7DA&sideLabels=ECE7DA&dates=9B9588" height="195" align="middle" alt="GitHub streak" /></a>
 </p>
 
 <br>
@@ -35,7 +37,7 @@
 <p align="center">
   <a href="https://oextime.com"><img src="assets/oex.svg" width="48%" alt="OEX Timepieces" /></a>
   &nbsp;
-  <img src="assets/holyai.svg" width="48%" alt="HolyAI" />
+  <a href="https://holyai.app"><img src="assets/holyai.svg" width="48%" alt="HolyAI" /></a>
 </p>
 
 <br>
@@ -51,5 +53,5 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,100:a78bfa&height=100&section=footer" width="100%" alt="" />
+  <img src="assets/footer.svg" width="100%" alt="" />
 </p>
